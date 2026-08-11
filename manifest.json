@@ -1,0 +1,48 @@
+﻿{
+    "Files":  [
+                  {
+                      "Path":  "D3DCompiler_47_cor3.dll",
+                      "Url":  "https://github.com/N0TSLAYER/nexus-updater/releases/download/v1.0.0/D3DCompiler_47_cor3.dll",
+                      "Sha256":  "a05f99734f7c4822fefc12b367af21fd0976ed6608752fb1e1e80b6ece7ecbbb",
+                      "Size":  4741488
+                  },
+                  {
+                      "Path":  "e_sqlite3.dll",
+                      "Url":  "https://github.com/N0TSLAYER/nexus-updater/releases/download/v1.0.0/e_sqlite3.dll",
+                      "Sha256":  "dccbabb2bc7e7d4302c44d9ce41b70721a7d0914fa4d289e2f340d39766ad102",
+                      "Size":  1691648
+                  },
+                  {
+                      "Path":  "NexusLauncher.exe",
+                      "Url":  "https://github.com/N0TSLAYER/nexus-updater/releases/download/v1.0.0/NexusLauncher.exe",
+                      "Sha256":  "fcc93bd15ea349d65ce25659e349c99b611b4171ca1a4bf89bf0a0bb99d3eac3",
+                      "Size":  156375446
+                  },
+                  {
+                      "Path":  "PenImc_cor3.dll",
+                      "Url":  "https://github.com/N0TSLAYER/nexus-updater/releases/download/v1.0.0/PenImc_cor3.dll",
+                      "Sha256":  "de4b183b33866d0f62f3244189e8e7fed102790b2325ed2f2b34f33056bee7ab",
+                      "Size":  158032
+                  },
+                  {
+                      "Path":  "PresentationNative_cor3.dll",
+                      "Url":  "https://github.com/N0TSLAYER/nexus-updater/releases/download/v1.0.0/PresentationNative_cor3.dll",
+                      "Sha256":  "3fb36edaa2c4fe4ac8be075a3a4e903da159bbe38fb77e51c32b58e2adecb2d6",
+                      "Size":  1235280
+                  },
+                  {
+                      "Path":  "vcruntime140_cor3.dll",
+                      "Url":  "https://github.com/N0TSLAYER/nexus-updater/releases/download/v1.0.0/vcruntime140_cor3.dll",
+                      "Sha256":  "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066",
+                      "Size":  124544
+                  },
+                  {
+                      "Path":  "wpfgfx_cor3.dll",
+                      "Url":  "https://github.com/N0TSLAYER/nexus-updater/releases/download/v1.0.0/wpfgfx_cor3.dll",
+                      "Sha256":  "cc40e27a3a7e14dd4a8c423081fa367406e093be1dc79759e56d828e140bc014",
+                      "Size":  1955624
+                  }
+              ],
+    "Version":  "1.0.0",
+    "MinimumVersion":  "1.0.0"
+}
